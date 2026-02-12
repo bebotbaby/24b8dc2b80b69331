@@ -1,0 +1,346 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1432
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.61,0:00:10.01,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:14.42,0:00:15.42,Default,,0,0,0,,GO!
+Dialogue: 0,0:00:15.42,0:00:17.95,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:00:17.95,0:00:19.18,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:19.19,0:00:20.49,Default,,0,0,0,,GO!
+Dialogue: 0,0:00:20.49,0:00:24.06,Default,,0,0,0,,♪ TRAINING HARD\N   TO BE THE BEST THAT WE CAN ♪
+Dialogue: 0,0:00:24.06,0:00:25.43,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:25.43,0:00:30.33,Default,,0,0,0,,♪ PROTECTING PEOPLE\N   FROM THE EVIL DAI SHI CLAN ♪
+Dialogue: 0,0:00:30.33,0:00:31.66,Default,,0,0,0,,♪ STAND UP\N   FOR WHAT WE KNOW IS RIGHT ♪
+Dialogue: 0,0:00:31.67,0:00:32.80,Default,,0,0,0,,♪ WE WILL NEVER LOSE A FIGHT ♪
+Dialogue: 0,0:00:32.80,0:00:34.47,Default,,0,0,0,,♪ DAI SHI ♪\N                     ♪ GO AWAY ♪
+Dialogue: 0,0:00:34.47,0:00:35.77,Default,,0,0,0,,♪ WE'RE HERE ♪\N             ♪ TO SAVE THE DAY ♪
+Dialogue: 0,0:00:35.77,0:00:38.10,Default,,0,0,0,,♪ 'CAUSE WE'RE\N       THE POWER RANGERS ♪
+Dialogue: 0,0:00:38.11,0:00:39.21,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:39.21,0:00:41.14,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:41.14,0:00:44.34,Default,,0,0,0,,♪ WE'RE FAST, WE'RE STRONG,\N          UNSTOPPABLE ♪
+Dialogue: 0,0:00:44.35,0:00:46.12,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:46.11,0:00:48.38,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:00:48.38,0:00:49.78,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:49.78,0:00:51.01,Default,,0,0,0,,♪ JUNGLE, HERE WE GO! ♪
+Dialogue: 0,0:00:51.02,0:00:52.32,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:52.32,0:00:53.55,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:53.55,0:00:55.18,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:55.19,0:00:56.42,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:56.42,0:00:57.69,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:57.69,0:00:59.82,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:59.83,0:01:02.13,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:01:02.13,0:01:04.83,Default,,0,0,0,,{\i1} PREVIOUSLY ON "POWER RANGERS{\i0}\N         {\i1} JUNGLE FURY"...{\i0}
+Dialogue: 0,0:01:04.83,0:01:09.27,Default,,0,0,0,,WE ASK THAT YOU, DAI SHI,\N  BECOME OUR PHANTOM BEAST KING.
+Dialogue: 0,0:01:09.27,0:01:11.47,Default,,0,0,0,,BRING ME\N  THE THREE MASTERS.
+Dialogue: 0,0:01:11.47,0:01:13.67,Default,,0,0,0,,Casey: SO, YOU THINK\N  THE SPIRIT RANGERS
+Dialogue: 0,0:01:13.67,0:01:16.30,Default,,0,0,0,,ARE BEING REMOTE-CONTROLLED\N  FROM THE MASTERS?
+Dialogue: 0,0:01:16.31,0:01:17.98,Default,,0,0,0,,JUST TELL ME\N HOW TO DESTROY THEM.
+Dialogue: 0,0:01:17.98,0:01:19.78,Default,,0,0,0,,I HAVE NO IDEA.
+Dialogue: 0,0:01:19.78,0:01:22.65,Default,,0,0,0,,[ Echoing ]{\i1} RJ...{\i0}\N     {\i1} YOU MUST TAKE THE RISK.{\i0}
+Dialogue: 0,0:01:22.65,0:01:24.68,Default,,0,0,0,,{\i1} WE WILL FIND THE ANSWER.{\i0}
+Dialogue: 0,0:01:36.33,0:01:38.06,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:01:46.34,0:01:48.84,Default,,0,0,0,,RJ: PERFECT.
+Dialogue: 0,0:01:48.84,0:01:50.74,Default,,0,0,0,,IT LOOKS\N      THE SAME TO ME.
+Dialogue: 0,0:01:50.74,0:01:52.21,Default,,0,0,0,,WELL, IT IS THE SAME.
+Dialogue: 0,0:01:52.21,0:01:55.18,Default,,0,0,0,,BUT INSTEAD OF USING TIGER,\NJAGUAR, CHEETAH SPIRITS,
+Dialogue: 0,0:01:55.18,0:01:58.18,Default,,0,0,0,,I TUNED IT TO ELEPHANT,\NBAT, AND SHARK SPIRITS.
+Dialogue: 0,0:01:58.19,0:02:00.19,Default,,0,0,0,,AH, BECAUSE\N        THE SPIRIT RANGERS
+Dialogue: 0,0:02:00.19,0:02:02.12,Default,,0,0,0,,ARE CONNECTED\N         TO THE MASTERS,
+Dialogue: 0,0:02:02.12,0:02:04.85,Default,,0,0,0,,WHO POSSESS ELEPHANT, BAT,\N        AND SHARK SPIRITS.
+Dialogue: 0,0:02:04.86,0:02:07.29,Default,,0,0,0,,IT'S EITHER CRAZY\N          OR BRILLIANT.
+Dialogue: 0,0:02:07.29,0:02:08.36,Default,,0,0,0,,NEITHER...
+Dialogue: 0,0:02:08.36,0:02:10.76,Default,,0,0,0,,IT'S SIMPLY FIGHTING FIRE\N      WITH FIRE.
+Dialogue: 0,0:02:10.76,0:02:14.06,Default,,0,0,0,,NOW, I TUNED THE WAVELENGTH\NSO THAT THE CANNON BLAST
+Dialogue: 0,0:02:14.07,0:02:16.54,Default,,0,0,0,,SHOULD CANCEL\N         YOUR OPPONENT'S SPIRIT.
+Dialogue: 0,0:02:16.54,0:02:19.04,Default,,0,0,0,,BY "CANCEL,"\NYOU MEAN DESTROY THE SPIRIT?
+Dialogue: 0,0:02:20.97,0:02:21.97,Default,,0,0,0,,YES.
+Dialogue: 0,0:02:21.98,0:02:24.15,Default,,0,0,0,,WHOA. DID I\N MISS SOMETHING HERE?
+Dialogue: 0,0:02:24.14,0:02:26.97,Default,,0,0,0,,IF YOU DESTROY THE SPIRIT,\NCOULDN'T YOU DESTROY THE MASTER?
+Dialogue: 0,0:02:26.98,0:02:29.08,Default,,0,0,0,,I...
+Dialogue: 0,0:02:29.08,0:02:30.31,Default,,0,0,0,,DON'T KNOW.
+Dialogue: 0,0:02:40.19,0:02:44.73,Default,,0,0,0,,YOU'LL BOW WHEN A PHANTOM BEAST\N GENERAL APPROACHES.
+Dialogue: 0,0:02:44.73,0:02:47.40,Default,,0,0,0,,THAT'S NO WAY\N         TO TREAT A LA--
+Dialogue: 0,0:02:47.40,0:02:48.37,Default,,0,0,0,,AAH!
+Dialogue: 0,0:02:51.51,0:02:55.38,Default,,0,0,0,,GREAT DAI SHI,\N      THE MASTERS ARE READY.
+Dialogue: 0,0:02:55.38,0:02:57.78,Default,,0,0,0,,PERHAPS THIS TIME,\N         YOU'LL PROVE YOURSELVES
+Dialogue: 0,0:02:57.78,0:03:01.12,Default,,0,0,0,,BY DESTROYING THE RANGERS\N              ONCE AND FOR ALL.
+Dialogue: 0,0:03:03.72,0:03:05.22,Default,,0,0,0,,JARROD...
+Dialogue: 0,0:03:06.85,0:03:08.25,Default,,0,0,0,,THINK BACK TO PAI ZHUQ.
+Dialogue: 0,0:03:08.26,0:03:11.19,Default,,0,0,0,,YOU WERE HONORABLE,\N      VIRTUOUS.
+Dialogue: 0,0:03:11.19,0:03:13.36,Default,,0,0,0,,YOU CAN BE AGAIN.
+Dialogue: 0,0:03:13.36,0:03:14.36,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:03:16.10,0:03:17.87,Default,,0,0,0,,QUIET, YOU!
+Dialogue: 0,0:03:17.86,0:03:20.43,Default,,0,0,0,,[ SCREAMING ]
+Dialogue: 0,0:03:22.74,0:03:24.94,Default,,0,0,0,,YOU PROTECT HIM --\N                  A HUMAN?!
+Dialogue: 0,0:03:30.34,0:03:32.51,Default,,0,0,0,,YOUR OUTBURST\NWILL WEAKEN HIS SPIRIT.
+Dialogue: 0,0:03:32.51,0:03:34.24,Default,,0,0,0,,DON'T DO IT AGAIN.
+Dialogue: 0,0:03:34.25,0:03:35.32,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:03:49.96,0:03:51.63,Default,,0,0,0,,AAH!\NAAH!         AAH!
+Dialogue: 0,0:03:51.63,0:03:54.60,Default,,0,0,0,,RJ:\N       KEEP YOUR EYES OPEN.
+Dialogue: 0,0:03:57.14,0:03:58.91,Default,,0,0,0,,WAIT.
+Dialogue: 0,0:03:58.91,0:04:00.44,Default,,0,0,0,,I SENSE SOMETHING.
+Dialogue: 0,0:04:02.34,0:04:03.97,Default,,0,0,0,,AAH!
+Dialogue: 0,0:04:14.12,0:04:16.35,Default,,0,0,0,,HYAH! HYAH!\N                   HA! HA!
+Dialogue: 0,0:04:18.43,0:04:20.16,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:04:21.23,0:04:22.16,Default,,0,0,0,,UGH!
+Dialogue: 0,0:04:33.47,0:04:35.00,Default,,0,0,0,,AAH!
+Dialogue: 0,0:04:40.31,0:04:42.64,Default,,0,0,0,,GUYS, LET'S DO IT!
+Dialogue: 0,0:04:42.65,0:04:45.02,Default,,0,0,0,,RIGHT!
+Dialogue: 0,0:04:48.49,0:04:50.32,Default,,0,0,0,,All:\N           CLAW CANNON!
+Dialogue: 0,0:04:50.32,0:04:51.25,Default,,0,0,0,,HA!
+Dialogue: 0,0:04:56.50,0:04:59.27,Default,,0,0,0,,POWERED BY ANIMAL SPIRITS!
+Dialogue: 0,0:05:02.67,0:05:04.14,Default,,0,0,0,,CHARGED!
+Dialogue: 0,0:05:07.61,0:05:08.98,Default,,0,0,0,,I HOPE THIS WORKS!
+Dialogue: 0,0:05:08.98,0:05:10.35,Default,,0,0,0,,STEADY!
+Dialogue: 0,0:05:13.78,0:05:16.72,Default,,0,0,0,,RANGERS...FIRE!
+Dialogue: 0,0:05:17.82,0:05:20.29,Default,,0,0,0,,Casey:\N        ALL RIGHT...FIRE!
+Dialogue: 0,0:05:26.46,0:05:27.86,Default,,0,0,0,,GUYS!
+Dialogue: 0,0:05:37.00,0:05:38.57,Default,,0,0,0,,UGH!
+Dialogue: 0,0:05:41.51,0:05:42.91,Default,,0,0,0,,IT WORKED!
+Dialogue: 0,0:05:44.21,0:05:46.14,Default,,0,0,0,,DAD!
+Dialogue: 0,0:05:50.22,0:05:53.55,Default,,0,0,0,,SO, YOU FIGURED OUT HOW\N   TO DESTROY A SPIRIT RANGER.
+Dialogue: 0,0:05:53.55,0:05:55.78,Default,,0,0,0,,HMM.\N         CONGRATULATIONS.
+Dialogue: 0,0:05:55.79,0:05:59.29,Default,,0,0,0,,YOU'VE ALSO DESTROYED\N        YOUR MASTER FINN.
+Dialogue: 0,0:05:59.29,0:06:01.73,Default,,0,0,0,,Flit: OH, NO. RJ!
+Dialogue: 0,0:06:01.73,0:06:03.20,Default,,0,0,0,,FLIT!
+Dialogue: 0,0:06:04.56,0:06:05.86,Default,,0,0,0,,AAH!
+Dialogue: 0,0:06:05.87,0:06:07.27,Default,,0,0,0,,OW!
+Dialogue: 0,0:06:09.44,0:06:13.38,Default,,0,0,0,,DAI SHI, MASTER FINN\NWASN'T ACTUALLY DESTROYED.
+Dialogue: 0,0:06:13.37,0:06:17.04,Default,,0,0,0,,HIS SPIRIT WAS CAPTURED\N IN THE CRYSTAL EYE,
+Dialogue: 0,0:06:17.04,0:06:20.71,Default,,0,0,0,,JUST AS MINE WAS\N  FOR 10,000 YEARS.
+Dialogue: 0,0:06:20.71,0:06:22.71,Default,,0,0,0,,THE STARLIGHT\N THAT COULD SAVE HIM
+Dialogue: 0,0:06:22.72,0:06:24.52,Default,,0,0,0,,PASSED MANY NIGHTS AGO.
+Dialogue: 0,0:06:24.52,0:06:26.82,Default,,0,0,0,,HE'S TRAPPED FOREVER.
+Dialogue: 0,0:06:26.82,0:06:29.72,Default,,0,0,0,,PUT HIM WHERE HE'LL\N         NEVER BE FOUND.
+Dialogue: 0,0:06:32.73,0:06:35.03,Default,,0,0,0,,CAST THIS INTO THE SEA.
+Dialogue: 0,0:06:35.03,0:06:37.06,Default,,0,0,0,,YES, GENERAL.
+Dialogue: 0,0:06:39.43,0:06:42.60,Default,,0,0,0,,OH, THIS ISN'T GOOD!
+Dialogue: 0,0:06:42.60,0:06:44.50,Default,,0,0,0,,HEY.
+Dialogue: 0,0:06:44.50,0:06:48.40,Default,,0,0,0,,IT WASN'T YOUR FAULT.\N  YOU DID YOUR BEST.
+Dialogue: 0,0:06:48.41,0:06:49.74,Default,,0,0,0,,DID I?
+Dialogue: 0,0:06:49.74,0:06:52.57,Default,,0,0,0,,I KEEP THINKING\NI MUST HAVE MISSED SOMETHING.
+Dialogue: 0,0:06:52.58,0:06:54.71,Default,,0,0,0,,MAYBE THERE WAS\N                 ANOTHER WAY.
+Dialogue: 0,0:06:54.71,0:06:58.31,Default,,0,0,0,,RJ, WE ALL FEEL TERRIBLE\N   ABOUT YOUR DAD.
+Dialogue: 0,0:06:58.32,0:07:01.55,Default,,0,0,0,,BUT HE'D BE\N   THE FIRST TO SAY
+Dialogue: 0,0:07:01.55,0:07:04.99,Default,,0,0,0,,THE LESSONS OF THE PAST\NWILL GUIDE YOU IN THE FUTURE.
+Dialogue: 0,0:07:11.23,0:07:14.17,Default,,0,0,0,,GOODBYE, MASTER FINN!
+Dialogue: 0,0:07:16.90,0:07:18.13,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:07:19.44,0:07:21.44,Default,,0,0,0,,OOH, GOTCHA!
+Dialogue: 0,0:07:21.44,0:07:24.14,Default,,0,0,0,,FLIT TO THE RESCUE!
+Dialogue: 0,0:07:28.02,0:07:29.02,Default,,0,0,0,,WELL?
+Dialogue: 0,0:07:29.02,0:07:30.35,Default,,0,0,0,,DID YOU FIND HIM?
+Dialogue: 0,0:07:30.35,0:07:32.95,Default,,0,0,0,,HE NEEDS MORE TIME.
+Dialogue: 0,0:07:32.95,0:07:35.68,Default,,0,0,0,,[ ALARM BLARING ]
+Dialogue: 0,0:07:35.69,0:07:39.33,Default,,0,0,0,,TIME IS THE ONE THING\N                WE DON'T HAVE.
+Dialogue: 0,0:07:39.33,0:07:40.93,Default,,0,0,0,,LET'S GO.
+Dialogue: 0,0:07:40.93,0:07:42.06,Default,,0,0,0,,LOOK OUT!
+Dialogue: 0,0:07:42.06,0:07:44.13,Default,,0,0,0,,AAH! AAH!
+Dialogue: 0,0:07:44.13,0:07:46.73,Default,,0,0,0,,YES, RUN!
+Dialogue: 0,0:07:49.04,0:07:50.54,Default,,0,0,0,,A PHANTOM BEAST\N             UNICORN?
+Dialogue: 0,0:07:50.54,0:07:52.01,Default,,0,0,0,,YES.
+Dialogue: 0,0:07:52.01,0:07:54.41,Default,,0,0,0,,[ ALL GASP ]
+Dialogue: 0,0:07:54.41,0:07:57.08,Default,,0,0,0,,NOT SO COCKY NOW, HUH?
+Dialogue: 0,0:07:57.08,0:07:58.45,Default,,0,0,0,,PATHETIC RANGERS!
+Dialogue: 0,0:08:00.41,0:08:02.01,Default,,0,0,0,,LET'S GO!
+Dialogue: 0,0:08:04.32,0:08:06.32,Default,,0,0,0,,LILY?
+Dialogue: 0,0:08:06.32,0:08:07.99,Default,,0,0,0,,CASEY?
+Dialogue: 0,0:08:07.99,0:08:09.46,Default,,0,0,0,,RJ!
+Dialogue: 0,0:08:09.46,0:08:12.43,Default,,0,0,0,,FLIT? WHAT ARE YOU\N                 DOING HERE?
+Dialogue: 0,0:08:12.43,0:08:15.77,Default,,0,0,0,,HELLO, MY FRIEND.\N  I BROUGHT YOU THE CRYSTAL EYE.
+Dialogue: 0,0:08:15.76,0:08:17.93,Default,,0,0,0,,YOUR FATHER\N        WASN'T DESTROYED.
+Dialogue: 0,0:08:17.93,0:08:19.80,Default,,0,0,0,,HIS SPIRIT\N       IS CAPTURED INSIDE.
+Dialogue: 0,0:08:19.80,0:08:21.07,Default,,0,0,0,,CAPTURED?\N              YES!
+Dialogue: 0,0:08:21.07,0:08:23.40,Default,,0,0,0,,YOU MEAN LIKE\N              THE PHANTOM BEAST?
+Dialogue: 0,0:08:23.40,0:08:26.10,Default,,0,0,0,,YES. DAI SHI HAD A WARRIOR\N     THROW IT INTO THE OCEAN
+Dialogue: 0,0:08:26.11,0:08:27.61,Default,,0,0,0,,SO YOU'D NEVER FIND IT.
+Dialogue: 0,0:08:27.61,0:08:30.04,Default,,0,0,0,,BUT I CAUGHT IT FOR YOU,\N            MY FRIEND.
+Dialogue: 0,0:08:30.04,0:08:32.21,Default,,0,0,0,,[ SIGHS ]
+Dialogue: 0,0:08:33.58,0:08:36.48,Default,,0,0,0,,EVEN IF THAT WAS TRUE,\N                IT'S TOO LATE.
+Dialogue: 0,0:08:36.48,0:08:39.41,Default,,0,0,0,,THE STARLIGHT'S PASSED.\N                WHAT CAN I DO?
+Dialogue: 0,0:08:39.42,0:08:42.82,Default,,0,0,0,,RJ, YOU AND YOUR FATHER\NARE PAI ZHUQ MASTERS.
+Dialogue: 0,0:08:42.82,0:08:45.82,Default,,0,0,0,,THERE ARE NO PROBLEMS\N  YOU CANNOT SOLVE,
+Dialogue: 0,0:08:45.83,0:08:48.93,Default,,0,0,0,,ONLY PROBLEMS\NYOU HAVE NOT SOLVED...YET.
+Dialogue: 0,0:08:48.93,0:08:51.56,Default,,0,0,0,,NOW I MUST HURRY BACK\N     TO CAMILLE.
+Dialogue: 0,0:08:51.56,0:08:53.43,Default,,0,0,0,,GOOD LUCK...MY FRIEND.
+Dialogue: 0,0:08:55.04,0:08:57.71,Default,,0,0,0,,THANKS, FLIT.
+Dialogue: 0,0:08:57.70,0:09:01.64,Default,,0,0,0,,THERE ARE NO PROBLEMS\N        YOU CANNOT SOLVE.
+Dialogue: 0,0:09:01.64,0:09:04.41,Default,,0,0,0,,YOU'RE A PAI ZHUQ MASTER.
+Dialogue: 0,0:09:04.41,0:09:06.98,Default,,0,0,0,,[ Echoing ]\N     {\i1} YOU MUST TAKE THE RISK.{\i0}
+Dialogue: 0,0:09:06.98,0:09:09.48,Default,,0,0,0,,{\i1} WE WILL FIND THE ANSWER.{\i0}
+Dialogue: 0,0:09:09.48,0:09:10.75,Default,,0,0,0,,[ SIGHS ]
+Dialogue: 0,0:09:10.75,0:09:15.09,Default,,0,0,0,,I TOOK THE RISK,\N   BUT I CAN'T FIND THE ANSWER.
+Dialogue: 0,0:09:15.09,0:09:18.96,Default,,0,0,0,,{\i1} WE{\i0} WILL FIND THE ANSWER -- WE.
+Dialogue: 0,0:09:18.96,0:09:20.49,Default,,0,0,0,,BUT HOW WILL{\i1} WE{\i0} FIND IT?
+Dialogue: 0,0:09:20.49,0:09:23.99,Default,,0,0,0,,YOU CAN'T HELP ME, DAD.
+Dialogue: 0,0:09:24.00,0:09:27.44,Default,,0,0,0,,UNLESS...
+Dialogue: 0,0:09:27.43,0:09:30.33,Default,,0,0,0,,YOU ALREADY DID.
+Dialogue: 0,0:09:30.34,0:09:31.61,Default,,0,0,0,,HYAH!             HYAH!
+Dialogue: 0,0:09:46.09,0:09:47.72,Default,,0,0,0,,RAH!
+Dialogue: 0,0:09:47.72,0:09:49.42,Default,,0,0,0,,UGH! AH!
+Dialogue: 0,0:09:58.37,0:10:00.94,Default,,0,0,0,,HYAH!\N              HA!
+Dialogue: 0,0:10:11.45,0:10:15.19,Default,,0,0,0,,STRIKE RIDER CRUISE,\N          FULL THROTTLE!
+Dialogue: 0,0:10:16.75,0:10:18.75,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:10:18.75,0:10:21.25,Default,,0,0,0,,STRIKE RIDER, HIGH SPEED!
+Dialogue: 0,0:10:21.25,0:10:23.95,Default,,0,0,0,,ATTACK MODE, GO!
+Dialogue: 0,0:10:29.33,0:10:30.93,Default,,0,0,0,,[ TIRES SCREECH ]
+Dialogue: 0,0:10:30.93,0:10:32.50,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:10:33.80,0:10:35.50,Default,,0,0,0,,JUNGLE MASTER MODE!
+Dialogue: 0,0:10:35.50,0:10:36.53,Default,,0,0,0,,HA!
+Dialogue: 0,0:10:47.45,0:10:49.05,Default,,0,0,0,,RJ: WHAT?\N   WHAT'S IN THERE?
+Dialogue: 0,0:10:49.05,0:10:51.25,Default,,0,0,0,,LET'S JUST SAY\N             IT'S A LITTLE LIGHT
+Dialogue: 0,0:10:51.25,0:10:52.68,Default,,0,0,0,,IN CASE THINGS GET DARK.
+Dialogue: 0,0:10:54.32,0:10:56.02,Default,,0,0,0,,I-I HOPE I'M RIGHT
+Dialogue: 0,0:10:56.02,0:10:59.29,Default,,0,0,0,,AND YOU CAPTURED\N          THE STARLIGHT.
+Dialogue: 0,0:10:59.29,0:11:01.22,Default,,0,0,0,,HERE GOES.
+Dialogue: 0,0:11:09.84,0:11:11.41,Default,,0,0,0,,DAD.
+Dialogue: 0,0:11:11.41,0:11:13.74,Default,,0,0,0,,RJ,\N             YOU FIGURED IT OUT!
+Dialogue: 0,0:11:13.74,0:11:15.41,Default,,0,0,0,,I KNEW YOU WOULDN'T\N                   GIVE UP.
+Dialogue: 0,0:11:15.41,0:11:17.44,Default,,0,0,0,,WELL, I HAD THE HELP\N  OF A FEW FRIENDS.
+Dialogue: 0,0:11:17.44,0:11:19.84,Default,,0,0,0,,FROM A FEW FRIENDS\N          OR FROM ONE'S OWN SON,
+Dialogue: 0,0:11:19.85,0:11:22.12,Default,,0,0,0,,WE ALL NEED A LITTLE HELP\N                NOW AND THEN.
+Dialogue: 0,0:11:23.88,0:11:25.15,Default,,0,0,0,,JUNGLE MACE!
+Dialogue: 0,0:11:25.15,0:11:26.42,Default,,0,0,0,,HUH! HA!
+Dialogue: 0,0:11:37.00,0:11:39.60,Default,,0,0,0,,AAAAH!
+Dialogue: 0,0:11:39.60,0:11:41.47,Default,,0,0,0,,JUNGLE FAN!
+Dialogue: 0,0:11:51.34,0:11:52.97,Default,,0,0,0,,BACK OFF, BAT!
+Dialogue: 0,0:12:15.54,0:12:18.14,Default,,0,0,0,,RJ, WE'RE TAKING\N        A BEATING HERE!
+Dialogue: 0,0:12:18.14,0:12:20.14,Default,,0,0,0,,I'M ON MY WAY.
+Dialogue: 0,0:12:20.14,0:12:21.54,Default,,0,0,0,,RJ!
+Dialogue: 0,0:12:21.54,0:12:23.67,Default,,0,0,0,,THE ONLY WAY\N            TO SAVE YOUR FRIENDS
+Dialogue: 0,0:12:23.68,0:12:25.68,Default,,0,0,0,,IS TO RESCUE\N              THE OTHER MASTERS.
+Dialogue: 0,0:12:25.68,0:12:27.05,Default,,0,0,0,,YOU AND I CAN DO THAT.
+Dialogue: 0,0:12:27.05,0:12:28.95,Default,,0,0,0,,WE KNOW OUR WAY\N                TO THE TEMPLE.
+Dialogue: 0,0:12:33.95,0:12:35.38,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:12:50.04,0:12:51.34,Default,,0,0,0,,[ ALL CHANTING ]
+Dialogue: 0,0:12:52.57,0:12:54.44,Default,,0,0,0,,AAH!
+Dialogue: 0,0:13:29.61,0:13:31.68,Default,,0,0,0,,MASTER FINN HAS ESCAPED\N               THE CRYSTAL EYE!
+Dialogue: 0,0:13:31.68,0:13:33.58,Default,,0,0,0,,THEY'RE ATTACKING\N     THE TEMPLE!
+Dialogue: 0,0:13:33.58,0:13:36.05,Default,,0,0,0,,THEY WILL TRY TO RESCUE\N              THE OTHER MASTERS!
+Dialogue: 0,0:13:37.18,0:13:38.41,Default,,0,0,0,,STOP.
+Dialogue: 0,0:13:40.99,0:13:43.26,Default,,0,0,0,,NO ONE TOUCHES THEM\N             BUT ME.
+Dialogue: 0,0:13:44.39,0:13:46.72,Default,,0,0,0,,[ BOTH GRUNTING ]
+Dialogue: 0,0:14:06.28,0:14:07.41,Default,,0,0,0,,[ GRUNTS ]
+Dialogue: 0,0:14:09.18,0:14:10.11,Default,,0,0,0,,HUH?
+Dialogue: 0,0:14:14.75,0:14:16.18,Default,,0,0,0,,[ GRUNTS ]
+Dialogue: 0,0:14:18.49,0:14:19.49,Default,,0,0,0,,HUH?
+Dialogue: 0,0:14:19.49,0:14:20.99,Default,,0,0,0,,HEY, THEY'RE GONE!
+Dialogue: 0,0:14:25.93,0:14:29.23,Default,,0,0,0,,MASTER PHANT,\N    ARE YOU OKAY?
+Dialogue: 0,0:14:29.24,0:14:30.61,Default,,0,0,0,,I THINK SO.
+Dialogue: 0,0:14:31.97,0:14:35.37,Default,,0,0,0,,CAN YOU STAND?\N                 YES. LET'S\N              GET OUT OF HERE.
+Dialogue: 0,0:14:35.38,0:14:37.71,Default,,0,0,0,,THE FOUR PAI ZHUQ MASTERS.
+Dialogue: 0,0:14:39.05,0:14:40.35,Default,,0,0,0,,YOU'RE NOT SO MIGHTY NOW.
+Dialogue: 0,0:14:40.35,0:14:43.08,Default,,0,0,0,,DAI SHI, IF YOU COULD,
+Dialogue: 0,0:14:43.08,0:14:46.18,Default,,0,0,0,,YOU WOULD DESTROY US\NAS YOU BLOW OUT A CANDLE.
+Dialogue: 0,0:14:46.19,0:14:50.19,Default,,0,0,0,,BUT JARROD'S BLACK LION SPIRIT\N  CANNOT BE CRUSHED.
+Dialogue: 0,0:14:50.19,0:14:53.19,Default,,0,0,0,,JARROD IS BURIED DEEP\N         IN MY DARKNESS.
+Dialogue: 0,0:14:53.19,0:14:55.39,Default,,0,0,0,,BURIED, MAYBE,\N   BUT LOST, NEVER.
+Dialogue: 0,0:14:55.40,0:14:58.60,Default,,0,0,0,,HIS HUMANITY IS AN ANTIDOTE\N   TO YOUR POISON,
+Dialogue: 0,0:14:58.60,0:15:01.30,Default,,0,0,0,,AND SOMEDAY,\NJARROD WILL CAST YOU OUT!
+Dialogue: 0,0:15:03.44,0:15:04.57,Default,,0,0,0,,AAAAAAH!
+Dialogue: 0,0:15:31.73,0:15:32.80,Default,,0,0,0,,Master Finn: RJ!
+Dialogue: 0,0:15:32.80,0:15:34.27,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:15:40.57,0:15:43.41,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:15:43.41,0:15:46.21,Default,,0,0,0,,Master Phant:\N      LET'S GO!
+Dialogue: 0,0:15:46.21,0:15:47.58,Default,,0,0,0,,COME ON!
+Dialogue: 0,0:15:52.65,0:15:53.58,Default,,0,0,0,,RJ: GO!
+Dialogue: 0,0:16:01.76,0:16:03.63,Default,,0,0,0,,[ ALL PANTING ]
+Dialogue: 0,0:16:05.20,0:16:07.87,Default,,0,0,0,,RINZIN POWER!
+Dialogue: 0,0:16:07.87,0:16:10.07,Default,,0,0,0,,AAAAH!            AAAAH!
+Dialogue: 0,0:16:10.07,0:16:13.47,Default,,0,0,0,,AAAAH!            AAAAH!
+Dialogue: 0,0:16:13.47,0:16:15.47,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:16:15.48,0:16:18.11,Default,,0,0,0,,THAT'S WHAT I NEED --
+Dialogue: 0,0:16:18.11,0:16:20.04,Default,,0,0,0,,RINZIN POWER.
+Dialogue: 0,0:16:20.05,0:16:24.15,Default,,0,0,0,,WITH YOU GONE,\NTHE BEASTS SHALL RULE THE WORLD!
+Dialogue: 0,0:16:26.62,0:16:28.59,Default,,0,0,0,,RJ: HEY!\N             WHAT?
+Dialogue: 0,0:16:28.59,0:16:29.99,Default,,0,0,0,,THAT'S NOT GONNA HAPPEN!
+Dialogue: 0,0:16:29.99,0:16:31.86,Default,,0,0,0,,RJ!\N              RJ!
+Dialogue: 0,0:16:31.86,0:16:34.39,Default,,0,0,0,,I'VE ALREADY BEATEN\N   FOUR RANGERS --
+Dialogue: 0,0:16:34.39,0:16:36.76,Default,,0,0,0,,ONE MORE IS NO CHALLENGE.
+Dialogue: 0,0:16:36.76,0:16:38.09,Default,,0,0,0,,HOW'S THIS\N               FOR A CHALLENGE?
+Dialogue: 0,0:16:38.10,0:16:39.77,Default,,0,0,0,,WHOA!\N    WHAT?
+Dialogue: 0,0:16:39.77,0:16:41.30,Default,,0,0,0,,WHOA!\N      NO WAY!
+Dialogue: 0,0:16:43.74,0:16:47.44,Default,,0,0,0,,THAT'S NOTHING.\N HERE'S A CHALLENGE.
+Dialogue: 0,0:16:47.44,0:16:48.37,Default,,0,0,0,,RINSHI!
+Dialogue: 0,0:16:52.28,0:16:53.28,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:16:53.28,0:16:54.75,Default,,0,0,0,,HA HA!\N          BRING IT ON!
+Dialogue: 0,0:16:56.98,0:16:58.51,Default,,0,0,0,,WITH THE STRENGTH OF A TIGER --
+Dialogue: 0,0:16:58.52,0:17:01.05,Default,,0,0,0,,JUNGLE FURY,\N          RED RANGER!
+Dialogue: 0,0:17:01.05,0:17:03.15,Default,,0,0,0,,WITH THE STEALTH OF A JAGUAR --
+Dialogue: 0,0:17:03.16,0:17:04.53,Default,,0,0,0,,JUNGLE FURY,\N           BLUE RANGER!
+Dialogue: 0,0:17:04.52,0:17:06.39,Default,,0,0,0,,WITH THE SPEED OF A CHEETAH --
+Dialogue: 0,0:17:06.39,0:17:08.06,Default,,0,0,0,,JUNGLE FURY,\N          YELLOW RANGER!
+Dialogue: 0,0:17:08.06,0:17:09.83,Default,,0,0,0,,WITH THE COURAGE OF A WOLF --
+Dialogue: 0,0:17:09.83,0:17:12.36,Default,,0,0,0,,JUNGLE FURY,\N           WOLF RANGER!
+Dialogue: 0,0:17:12.37,0:17:13.90,Default,,0,0,0,,WITH THE POWER OF A RHINO --
+Dialogue: 0,0:17:13.90,0:17:16.57,Default,,0,0,0,,JUNGLE FURY,\N          RHINO RANGER!
+Dialogue: 0,0:17:16.57,0:17:18.07,Default,,0,0,0,,WITH THE SPIRIT OF A BAT --
+Dialogue: 0,0:17:18.07,0:17:20.54,Default,,0,0,0,,JUNGLE FURY,\N          BAT RANGER!
+Dialogue: 0,0:17:20.54,0:17:22.71,Default,,0,0,0,,WITH THE SPIRIT OF A SHARK --
+Dialogue: 0,0:17:22.71,0:17:24.74,Default,,0,0,0,,JUNGLE FURY,\N          SHARK RANGER!
+Dialogue: 0,0:17:24.74,0:17:26.41,Default,,0,0,0,,WITH THE SPIRIT\N        OF AN ELEPHANT --
+Dialogue: 0,0:17:26.41,0:17:28.68,Default,,0,0,0,,JUNGLE FURY,\N         ELEPHANT RANGER!
+Dialogue: 0,0:17:28.68,0:17:32.78,Default,,0,0,0,,All: WE SUMMON\N THE ANIMAL SPIRITS FROM WITHIN!
+Dialogue: 0,0:17:32.79,0:17:36.49,Default,,0,0,0,,[ Echoing ]\N   POWER RANGERS, JUNGLE FURY!
+Dialogue: 0,0:17:37.99,0:17:40.66,Default,,0,0,0,,GET THEM!
+Dialogue: 0,0:17:40.66,0:17:41.99,Default,,0,0,0,,LET'S GET 'EM!
+Dialogue: 0,0:18:16.53,0:18:17.73,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:19:04.44,0:19:06.77,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:19:13.32,0:19:16.15,Default,,0,0,0,,JUNGLECHUKS!\N              HYAH!
+Dialogue: 0,0:19:22.10,0:19:23.47,Default,,0,0,0,,JUNGLE BO!
+Dialogue: 0,0:19:23.46,0:19:25.96,Default,,0,0,0,,[ CRACKLING ]
+Dialogue: 0,0:19:36.51,0:19:38.48,Default,,0,0,0,,JUNGLE TONFA!
+Dialogue: 0,0:19:50.19,0:19:51.16,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:20:10.24,0:20:12.78,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:20:12.78,0:20:14.01,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:20:14.01,0:20:15.34,Default,,0,0,0,,GO!
+Dialogue: 0,0:20:15.35,0:20:19.65,Default,,0,0,0,,♪ TRAINING HARD\N   TO BE THE BEST THAT WE CAN ♪
+Dialogue: 0,0:20:19.65,0:20:21.02,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:20:21.02,0:20:23.99,Default,,0,0,0,,♪ PROTECTING PEOPLE\N   FROM THE EVIL DAI SHI CLAN ♪
+Dialogue: 0,0:20:23.99,0:20:25.19,Default,,0,0,0,,COME ON!
+Dialogue: 0,0:20:25.19,0:20:26.76,Default,,0,0,0,,♪ STAND UP\N   FOR WHAT WE KNOW IS RIGHT ♪
+Dialogue: 0,0:20:26.76,0:20:29.16,Default,,0,0,0,,♪ WE WILL NEVER LOSE A FIGHT ♪
+Dialogue: 0,0:20:29.16,0:20:30.93,Default,,0,0,0,,RINZIN POWER!
+Dialogue: 0,0:20:30.93,0:20:33.26,Default,,0,0,0,,♪ 'CAUSE WE'RE\N       THE POWER RANGERS ♪
+Dialogue: 0,0:20:33.27,0:20:34.37,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:20:34.37,0:20:36.44,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:20:36.44,0:20:39.41,Default,,0,0,0,,♪ WE'RE FAST, WE'RE STRONG,\N          UNSTOPPABLE ♪
+Dialogue: 0,0:20:39.41,0:20:41.71,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:20:41.71,0:20:43.91,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:20:43.91,0:20:45.11,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:20:45.11,0:20:47.41,Default,,0,0,0,,♪ JUNGLE, HERE WE GO! ♪
+Dialogue: 0,0:20:47.41,0:20:50.34,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:20:50.35,0:20:52.85,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:20:52.85,0:20:56.59,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:20:56.59,0:20:58.06,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:21:01.49,0:21:02.49,Default,,0,0,0,,MASTER PHANT!
+Dialogue: 0,0:21:02.50,0:21:04.03,Default,,0,0,0,,WELCOME BACK,\N          MASTER SWOOP.
+Dialogue: 0,0:21:04.03,0:21:06.20,Default,,0,0,0,,[ LAUGHS ] WHAT A RELIEF\N              TO SEE YOU AGAIN.
+Dialogue: 0,0:21:06.20,0:21:08.67,Default,,0,0,0,,WE THOUGHT AFTER WE FIRED\N              THE CLAW CANNON...
+Dialogue: 0,0:21:08.67,0:21:10.57,Default,,0,0,0,,HEY, YOU CAN'T GET RID OF ME\N     THAT EASILY.
+Dialogue: 0,0:21:10.57,0:21:13.00,Default,,0,0,0,,FROM NOW ON,\N  YOU'LL HAVE THE SPIRIT RANGERS
+Dialogue: 0,0:21:13.01,0:21:14.88,Default,,0,0,0,,TO HELP YOU BATTLE\N           THE DAI SHI.
+Dialogue: 0,0:21:14.87,0:21:17.60,Default,,0,0,0,,FIGHT STRONG.\N   FIGHT TOGETHER.
+Dialogue: 0,0:21:18.78,0:21:20.28,Default,,0,0,0,,AND TAKE THE RISK.
+Dialogue: 0,0:21:24.05,0:21:25.08,Default,,0,0,0,,CAMILLE!
+Dialogue: 0,0:21:26.22,0:21:29.42,Default,,0,0,0,,YOU PHANTOM BEASTS\N      ARE SO BIG AND STRONG
+Dialogue: 0,0:21:29.42,0:21:31.22,Default,,0,0,0,,WITH YOUR RINZIN POWER.
+Dialogue: 0,0:21:31.22,0:21:34.29,Default,,0,0,0,,PERHAPS YOU COULD GIVE\N         A LITTLE TO ME.
+Dialogue: 0,0:21:34.29,0:21:37.52,Default,,0,0,0,,A CHAMELEON\N             WITH RINZIN POWER?!
+Dialogue: 0,0:21:37.53,0:21:39.56,Default,,0,0,0,,YOU MUST BE JOKING.
+Dialogue: 0,0:21:39.57,0:21:42.64,Default,,0,0,0,,WE BROUGHT YOU THE MASTERS,\N     CREATED THE SPIRIT RANGERS.
+Dialogue: 0,0:21:42.64,0:21:45.17,Default,,0,0,0,,CERTAINLY, THAT PROVES\N       THAT WE ARE LOYAL TO YOU.
+Dialogue: 0,0:21:45.17,0:21:47.67,Default,,0,0,0,,I'D SAY THAT IT PROVES\NTHAT YOU'RE INCOMPETENT.
+Dialogue: 0,0:21:47.67,0:21:49.60,Default,,0,0,0,,YOUR SPIRIT RANGERS\N    ONLY SUCCEEDED
+Dialogue: 0,0:21:49.61,0:21:51.38,Default,,0,0,0,,IN MAKING\NTHE RANGERS STRONGER.
+Dialogue: 0,0:21:51.38,0:21:54.32,Default,,0,0,0,,THEN GIVE US\N                ANOTHER TEST.
+Dialogue: 0,0:21:54.31,0:21:56.21,Default,,0,0,0,,TIGER SPIRIT.
+Dialogue: 0,0:22:02.32,0:22:04.25,Default,,0,0,0,,[ THEME SONG PLAYS ]
